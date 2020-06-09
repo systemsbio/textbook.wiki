@@ -1,4 +1,5 @@
-# "Systems in Biology" textbook project 
+# Wiki for Contributors to the "Systems in Biology" Textbook Project
+ 
 (This is primarily intended for collaborators, but is publicly readable)
 
 This is currently an **experiment** to determine the feasibility of remixing open content when the license allows it. 
