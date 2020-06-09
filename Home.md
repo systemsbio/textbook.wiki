@@ -1,5 +1,5 @@
 # Wiki for Contributors to the SIB Project
-## _Systems in Biology:_ An Open Education Textbook
+## _Systems in Biology: An Open Education Textbook_
 
 (This is primarily intended for collaborators, but is publicly readable)
 
