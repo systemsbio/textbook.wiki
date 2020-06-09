@@ -1,4 +1,5 @@
-# Wiki for Contributors to the "Systems in Biology" Textbook Project
+# Wiki for Contributors to the 
+"Systems in Biology" Textbook Project
  
 (This is primarily intended for collaborators, but is publicly readable)
 
