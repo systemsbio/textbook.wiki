@@ -57,7 +57,7 @@ so an option might be
 
 4) to enable this, perhaps a folder structure on a person's computer
 
-/book
+  /book
         /assets   -- a repo for figures and binaries, currently.
                      Pulled out of contents in case need to be managed outside of usual git, due to size/bloat
 
@@ -65,21 +65,44 @@ so an option might be
             /collect    folder with new/draft material to be added, may not--yet--be in properly formatted markdown
                         the latter folder would allow people to be less strict about figure captions, etc.
                         (maybe even allow for diversity of formats, esp if format plays well with pandoc)
-            /parts      folder with properly formatted markdown material ready for publication in next edition
+            /stable     folder with properly formatted markdown material ready for publication in next edition
                         the content here will need to be a little more rigorous in formatting
+                        title, license, toc, is *specific* to tex and html, thus not in md files
+                        Also precisdef and precistoc not currently in markdown
+
+                        preface.md
+                        intro.md
+                        biosys.md
+                        scisys.md
+                        infsys.md
+                        comsys.md
+                        tecsys.md
+                        app1.md
+                        app2.md etc.
+                        sup1.md
+                        sup2.md etc.
+                        colophon
+                        the rest of backmatter in pdf is automatically generated...some like glossary could be generated first in pdf, then made into html.
+
+
 
         /sib-latex -- a repo for creating the pdfs
             main.tex    the file to be compiled that calls the parts in ./texparts
-            /texparts   folder that contains latex exports from md files in ../../contents/parts
+            /texstable   folder that contains latex exports from md files in ../../contents/stable
+
+
+
             (for now, when early in draft  may include markdown files in rough drafts via markdown package
                  and input via ../contents/collect/filename or similar)
 
         /textbook    -- a repo for online edition/release
-            /htmlparts  folder that contains html exports from ../../contents/parts
+            /htmlstable   folder that contains html exports from ../../contents/stable
+            /pdf          folder for edition/releases of printable pdfs
                         perhaps needed only if serving from github pages
                          (but will html parts files be be too large of chunks? will need to revisit how to "chunk" the html content?)
 
 my local pc also has folders
+
         /sib-research  -- a private repo in jaysnoddy acct. only for my researching a topic.
                          This is here out of abundance of caution.
                          Occasionally contained the rough equivalent of the old-style research index cards with small quotes from copyrighted material.
@@ -89,8 +112,15 @@ my local pc also has folders
 
         /stage     -- a private (privatish, someday?) repo that I use to stage content to be added to /contents,
                            but contains a lot of stuff that I have accumulated that may not ever see the light of day
-                           hides the mess of merging major, different drafts of mine in different formats, and open-licensed stuff that MAY be useful, etc.
+                           hides the mess of merging major, different drafts of mine in different formats, and looking at some open-licensed stuff that MAY be useful, etc.
                     /ready -- a folder for material *ready* for inclusion in contents repo (final stage here)
+                      forintro.md
+                      forbiosys.md
+                      forscisys.md
+                      forinfsys.md
+                      forcomsys.md
+                      fortecsys.md
+
                     /source1-n folders for major sources (often first stage of downloaded content from my other writing or other sources)
                     /parta to partx or topicx folders for drafting / remixing content topics/parts (often second stage where it is merged and massaged, images fixed, etc.)
                     no deep nesting of folders--except maybe sources, as it screws up calling assets/figures.
