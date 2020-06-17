@@ -87,15 +87,12 @@ so an option might be
 
 
         /sib-latex -- a repo for creating the pdfs
-            main.tex    the file to be compiled that calls the parts in ./texparts
             /texstable   folder that contains latex exports from md files in ../../contents/stable
-
-
-
+            the /texstable/book.tex file is the main file to be complied
             (for now, when early in draft  may include markdown files in rough drafts via markdown package
                  and input via ../contents/collect/filename or similar)
 
-        /textbook    -- a repo for online edition/release
+        /textbook    -- a repo for online web presence for latest edition/release
             /htmlstable   folder that contains html exports from ../../contents/stable
             /pdf          folder for edition/releases of printable pdfs
                         perhaps needed only if serving from github pages
@@ -104,16 +101,18 @@ so an option might be
 my local pc also has folders
 
         /sib-research  -- a private repo in jaysnoddy acct. only for my researching a topic.
+                         use /stage routinely -- use this /sib-research when still exploring and taking notes from both closed and open sources
                          This is here out of abundance of caution.
-                         Occasionally contained the rough equivalent of the old-style research index cards with small quotes from copyrighted material.
-                         In researching, drafting, and reducing to fair use with citations, there may temporarily be 'closed' content that should not be available online, even if buried in an obscure public git repo.
+                         Occasionally contains the rough equivalent of the old-style research index cards with small quotes from copyrighted material.
+                         In researching, drafting, and reducing to fair use with citations, there may temporarily be 'closed' copyrighted content that should not be available online, even if buried in an obscure and deprecated, branch of an obscure public git repo.
 
-        /textbook.wiki -- a repo to develop content for potential contributors
-
-        /stage     -- a private (privatish, someday?) repo that I use to stage content to be added to /contents,
-                           but contains a lot of stuff that I have accumulated that may not ever see the light of day
+        /stage     -- a repo that I use to stage content to be added to /contents,
+                          use /stage routinely-- use /sib-research when still exploring and taking notes from both closed and open sources
                            hides the mess of merging major, different drafts of mine in different formats, and looking at some open-licensed stuff that MAY be useful, etc.
-                    /ready -- a folder for material *ready* for inclusion in contents repo (final stage here)
+                           may contain a lot of commits that may not be worth showing in final vers. esp. if use rebase to remove fluff when merging into /content.
+                           now private, but suitable for sharing, someday, with other primary authors?
+                           to allow this sharing, no temporary research notes with copyrighted notes, as in always private /sib-research
+                    /ready -- a subfolder for material in /stage *ready* for inclusion in contents repo (final stage here)
                       forintro.md
                       forbiosys.md
                       forscisys.md
@@ -121,8 +120,30 @@ my local pc also has folders
                       forcomsys.md
                       fortecsys.md
 
-                    /source1-n folders for major sources (often first stage of downloaded content from my other writing or other sources)
+                    /source1-n subfolders for major sources (often first stage of downloaded content from my other writing or other sources)
                     /parta to partx or topicx folders for drafting / remixing content topics/parts (often second stage where it is merged and massaged, images fixed, etc.)
                     no deep nesting of folders--except maybe sources, as it screws up calling assets/figures.
+
+
+        /textbook.wiki -- a repo to develop content for potential contributors
+
+
+        /assetsoutside
+                    for large files outside git, esp. large pdfs or images from others esp., that I do not want to clutter up github repos
+                    esp. for 'unoriginal' content that is available elsewhere
+
+        /collections subfolders in /collections will have copies--esp-git forks--
+                         for other's large projects that are largely standalone
+                         This is meant, in part, to support the CC-idea of collections
+                         folder NOT meant for material that needs remixing
+                         If simple md files, perhaps better to put into ./contents/collect/
+
+                         Only to be used if these will not need extensive reworking organization, editing, etc.
+                         This folder, itself, is not a git repo, but may contain them in subfolders
+                         Mainly for supplementary chapters or sections.
+                         May contain different licenses, esp non-comm.
+                          as this breaks the folder depth, images and inputs may be tricky.
+                          may be pandoc'ed outside of usual process
+                          thus each subfolder may need md, html, pdf, or tex subsubfolders for different content types
 
         /sib-collect   -- a deprecated and currently empty repo with perhaps no current function?
