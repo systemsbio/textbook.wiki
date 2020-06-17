@@ -1,17 +1,23 @@
-# My curren rules for my acquistion, citing, and attributing
+# My current thoughts for my acquisition, citing, and attributing
+(crude notes, for now)
+TODO(8) fix 
 
-https://creativecommons.org/use-remix/ remix possible for several liceses, but for large project remixing is difficult for several reasons:
+https://creativecommons.org/use-remix/ remix possible for several licenses, but for large project remixing is difficult for several reasons:
 - technical reasons
 - legal reasons
 - academic integrity reasons
 -
-TODO{5} finish, edit crude notes
+
 best practice ? for editing
 inside of outside of source commenting (but  space before the TODO e. g.  in latex
 
-** The comments about licences and attribution should be preserved until nearly the end/merge to bestdraft branch.**
+** The comments about licences and attribution should be preserved until final draft.**
 
-*some* of the following issues might be handled by markdown code, but that format is often fiddly to type.  if you mistype those formats in heat of writing, then pandoc may fail in ways that are undesirable Worse , some of these may not work across all flavrs of markdown.  far better, I find,  to fix cites and footnotes when going through draft document to ONLY do that.  To that end, there is a package in atom that can be used to list and find these keyword ,(have to add CITE and LIC in settings, though)  There is no need to tell atom about {labels}
+*Some* of the following issues in citation might be handled by markdown or latex code, but those formats are often fiddly to type. If you mistype those formats in heat of writing, then pandoc may fail in ways that are undesirable 
+Worse, some of these may not work as you convert between markdown and latex.  Far better, I find,  to fix cites and footnotes when going through draft document to ONLY do that.  
+
+To that end, there is a package in atom that can be used to list and find these keyword ,
+(have to add CITE and LIC in settings, though) 
 
  TODO and 'TODO{label} something' disscussion,  where {label} is a short tag that you can decide on and use
 
